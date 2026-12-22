@@ -134,5 +134,5 @@ The repo includes a self-authored `SECURITY_AUDIT.md` and `SECURITY_IMPLEMENTATI
 
 IP-SAKTI Sahayak provides AI-assisted compliance guidance based on retrieved authoritative sources. It is **not** a final legal opinion, statutory approval, or patentability determination — verdicts should be reviewed by a qualified legal professional before being relied upon.
 
-## License
+
 

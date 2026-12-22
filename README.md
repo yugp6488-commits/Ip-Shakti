@@ -136,4 +136,3 @@ IP-SAKTI Sahayak provides AI-assisted compliance guidance based on retrieved aut
 
 ## License
 
-No license file is currently included — add one before distributing or accepting contributions.

@@ -50,8 +50,8 @@ The legal knowledge base is kept current via a **Crawl4AI**-powered gazette craw
 | Multilingual translation | Bhashini API |
 | Web ingestion | Crawl4AI |
 
-## Repository layout
 
+      
 ```
 Ip-Shakti/
 ├── backend/

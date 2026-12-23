@@ -16,7 +16,7 @@ export function TankBackground() {
           <MeshDistortMaterial
             color="#0f172a"
             attach="material"
-            distort={0.6} // how wavy it is
+            distort={0.6} 
             speed={1.5} 
             roughness={0.2}
             metalness={0.8}

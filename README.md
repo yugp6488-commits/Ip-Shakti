@@ -121,7 +121,7 @@ pnpm dev
 | `POST /api/v1/analyze` | Submit a formulation for compliance analysis |
 | `POST /api/v1/crawl-gazette` | Crawl and ingest a gazette notification URL into the legal corpus |
 | `POST /api/v1/ingest-pdf` | Upload a legal PDF for ingestion into pgvector |
-| `POST /api/v1/auth/*` | Authentication |
+| `POST /api/v1/auth/*` | Authentication 
 
 All write-heavy endpoints are rate-limited per client IP, and file uploads are validated by MIME type, magic bytes, and a 5MB streaming size cap.
 

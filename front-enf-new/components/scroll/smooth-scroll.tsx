@@ -16,8 +16,7 @@ export function SmoothScroll({ children }: SmoothScrollProps) {
   const lenis = useLenis(ScrollTrigger.update)
 
   useEffect(() => {
-    // Drive Lenis from GSAP's ticker instead of its own rAF loop, so both
-    // stay perfectly in sync.
+ 
     const update = (time: number) => {
       lenis?.raf(time * 1000)
     }

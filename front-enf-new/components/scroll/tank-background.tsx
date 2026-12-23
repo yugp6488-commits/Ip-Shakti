@@ -17,7 +17,7 @@ export function TankBackground() {
             color="#0f172a"
             attach="material"
             distort={0.6} // how wavy it is
-            speed={1.5} // how fast it undulates
+            speed={1.5} 
             roughness={0.2}
             metalness={0.8}
           />

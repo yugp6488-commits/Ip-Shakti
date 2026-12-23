@@ -11,11 +11,7 @@ interface SmoothScrollProps {
   children: ReactNode
 }
 
-/**
- * Global smooth-scroll provider. Wraps the app in a Lenis root instance and
- * keeps GSAP's ScrollTrigger in lockstep with Lenis's own rAF loop so pinned /
- * scrubbed animations never stutter or desync from the visual scroll position.
- */
+
 export function SmoothScroll({ children }: SmoothScrollProps) {
   const lenis = useLenis(ScrollTrigger.update)
 

@@ -3,10 +3,7 @@
 import { Canvas } from '@react-three/fiber'
 import { Environment, MeshDistortMaterial } from '@react-three/drei'
 
-/**
- * Fixed, full-bleed WebGL backdrop that sits behind all DOM content.
- * A single distorted sphere gives a dark, gooey / underwater-room feel.
- */
+
 export function TankBackground() {
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 bg-zinc-950" aria-hidden="true">
